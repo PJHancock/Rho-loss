@@ -1,0 +1,9 @@
+# You can either use the precomputed irreducible losses or compute the
+# irreducible losses again at each iteration with the irreducible loss model.
+# Most of the time, you will want to use the precomputed losses, as this is much
+# faster. 
+# Use this config file to use precomputed losses.
+#
+
+_target_: torch.load
+f: "/home/phancock/RHO-Loss/logs/runs/2025-08-06/13-00-28/checkpoints/irred_losses_and_checks.pt" #path to precomputed loss file
